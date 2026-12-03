@@ -15,7 +15,7 @@
   <samp>
       <br>
       <br>
-      Hi! I'm <b>ServiceNow Developer</b>
+      Hi! I'm <b>Data Engineering Intern</b>
   </samp>
 </div>
 
